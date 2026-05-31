@@ -1,0 +1,98 @@
+{
+  "common": {
+    "appName": "Awesome Pizza",
+    "language": "Lingua",
+    "italian": "Italiano",
+    "english": "Inglese",
+    "loading": "Caricamento...",
+    "save": "Salva",
+    "cancel": "Annulla",
+    "back": "Indietro",
+    "logout": "Esci"
+  },
+  "home": {
+    "welcome": "Benvenuto da Awesome Pizza!",
+    "createOrder": "Crea ordine",
+    "createOrderDesc": "Sfoglia il nostro menu e ordina la tua pizza preferita.",
+    "trackOrder": "Traccia il tuo ordine",
+    "trackOrderDesc": "Inserisci il codice per seguire lo stato del tuo ordine."
+  },
+  "nav": {
+    "newOrder": "Nuovo ordine",
+    "trackOrder": "Traccia ordine",
+    "staffLogin": "Login staff",
+    "kitchen": "Cucina"
+  },
+  "login": {
+    "title": "Login staff",
+    "username": "Username",
+    "password": "Password",
+    "submit": "Accedi",
+    "usernameRequired": "Username obbligatorio",
+    "passwordRequired": "Password obbligatoria",
+    "invalidCredentials": "Username o password non validi",
+    "success": "Login effettuato"
+  },
+  "order": {
+    "title": "Crea ordine",
+    "menuTitle": "Il nostro Menu",
+    "customerName": "Nome cliente",
+    "customerNamePlaceholder": "Inserisci il tuo nome",
+    "customerNameRequired": "Inserisci il tuo nome",
+    "pizzaName": "Pizza",
+    "quantity": "Quantità",
+    "notes": "Note",
+    "addItem": "Aggiungi elemento",
+    "addToCart": "Aggiungi",
+    "addedToCart": "{{qty}}x {{name}} aggiunto al carrello",
+    "cartTitle": "Il tuo ordine",
+    "cartEmpty": "Il carrello è vuoto",
+    "submit": "Invia ordine",
+    "confirmTitle": "Conferma ordine",
+    "confirmMessage": "Sei sicuro di voler inviare questo ordine?",
+    "confirmOk": "Sì, invia ordine",
+    "success": "Ordine creato con successo",
+    "successTitle": "Ordine inviato!",
+    "orderCode": "Codice ordine",
+    "trackHint": "Puoi usare questo codice per tracciare il tuo ordine.",
+    "goToTrack": "Traccia il mio ordine",
+    "newOrder": "Nuovo ordine"
+  },
+  "track": {
+    "title": "Traccia ordine",
+    "orderCode": "Codice ordine",
+    "placeholder": "Inserisci il codice ordine",
+    "submit": "Cerca",
+    "status": "Stato",
+    "customerName": "Cliente",
+    "createdAt": "Creato il",
+    "notFound": "Ordine non trovato",
+    "statuses": {
+      "PENDING": "In attesa",
+      "IN_PROGRESS": "In preparazione",
+      "COMPLETED": "Completato"
+    }
+  },
+  "kitchen": {
+    "title": "Cucina",
+    "tabPending": "Ordini in attesa",
+    "tabCompleted": "Ordini completati",
+    "pendingQueue": "Coda",
+    "inProgress": "In preparazione",
+    "take": "Prendi in carico",
+    "complete": "Completato",
+    "confirmTake": "Prendere in carico questo ordine?",
+    "confirmComplete": "Segnare come completato?",
+    "taken": "Ordine preso in carico!",
+    "completed": "Ordine completato!",
+    "completedStatus": "Completato",
+    "empty": "Nessun ordine in attesa",
+    "noCompleted": "Nessun ordine completato",
+    "refresh": "Aggiorna"
+  },
+  "error": {
+    "generic": "Si è verificato un errore",
+    "unauthorized": "Non autorizzato",
+    "notFound": "Risorsa non trovata"
+  }
+}

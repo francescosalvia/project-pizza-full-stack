@@ -1,0 +1,98 @@
+{
+  "common": {
+    "appName": "Awesome Pizza",
+    "language": "Language",
+    "italian": "Italian",
+    "english": "English",
+    "loading": "Loading...",
+    "save": "Save",
+    "cancel": "Cancel",
+    "back": "Back",
+    "logout": "Logout"
+  },
+  "home": {
+    "welcome": "Welcome to Awesome Pizza!",
+    "createOrder": "Create Order",
+    "createOrderDesc": "Browse our menu and order your favourite pizza.",
+    "trackOrder": "Track Your Order",
+    "trackOrderDesc": "Enter your code to follow the status of your order."
+  },
+  "nav": {
+    "newOrder": "New Order",
+    "trackOrder": "Track Order",
+    "staffLogin": "Staff Login",
+    "kitchen": "Kitchen"
+  },
+  "login": {
+    "title": "Staff Login",
+    "username": "Username",
+    "password": "Password",
+    "submit": "Login",
+    "usernameRequired": "Username is required",
+    "passwordRequired": "Password is required",
+    "invalidCredentials": "Invalid username or password",
+    "success": "Login successful"
+  },
+  "order": {
+    "title": "Create Order",
+    "menuTitle": "Our Menu",
+    "customerName": "Customer name",
+    "customerNamePlaceholder": "Enter your name",
+    "customerNameRequired": "Please enter your name",
+    "pizzaName": "Pizza",
+    "quantity": "Quantity",
+    "notes": "Notes",
+    "addItem": "Add item",
+    "addToCart": "Add",
+    "addedToCart": "{{qty}}x {{name}} added to cart",
+    "cartTitle": "Your Order",
+    "cartEmpty": "Your cart is empty",
+    "submit": "Place order",
+    "confirmTitle": "Confirm order",
+    "confirmMessage": "Are you sure you want to place this order?",
+    "confirmOk": "Yes, place order",
+    "success": "Order created successfully",
+    "successTitle": "Order placed!",
+    "orderCode": "Order code",
+    "trackHint": "You can use this code to track your order.",
+    "goToTrack": "Track my order",
+    "newOrder": "New order"
+  },
+  "track": {
+    "title": "Track Order",
+    "orderCode": "Order code",
+    "placeholder": "Enter your order code",
+    "submit": "Track",
+    "status": "Status",
+    "customerName": "Customer",
+    "createdAt": "Created at",
+    "notFound": "Order not found",
+    "statuses": {
+      "PENDING": "Pending",
+      "IN_PROGRESS": "In Progress",
+      "COMPLETED": "Completed"
+    }
+  },
+  "kitchen": {
+    "title": "Kitchen",
+    "tabPending": "Pending Orders",
+    "tabCompleted": "Completed Orders",
+    "pendingQueue": "Queue",
+    "inProgress": "Currently preparing",
+    "take": "Take order",
+    "complete": "Complete",
+    "confirmTake": "Take this order?",
+    "confirmComplete": "Mark as completed?",
+    "taken": "Order taken!",
+    "completed": "Order completed!",
+    "completedStatus": "Completed",
+    "empty": "No pending orders",
+    "noCompleted": "No completed orders",
+    "refresh": "Refresh"
+  },
+  "error": {
+    "generic": "Something went wrong",
+    "unauthorized": "Unauthorized",
+    "notFound": "Resource not found"
+  }
+}
