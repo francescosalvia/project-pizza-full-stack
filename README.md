@@ -1,41 +1,39 @@
 # Awesome Pizza
 
-Applicazione full-stack per la gestione degli ordini di una pizzeria.
+Full-stack ordering application for a pizza restaurant.
 
-| Layer | Tecnologia |
-|-------|-----------|
-| Backend | Java 21 · Spring Boot 3 · H2 (in-memory) |
-| Frontend | React 19 · Vite · Ant Design |
-| Infra | Docker · Docker Compose |
+| Layer    | Technology                               |
+| -------- | ---------------------------------------- |
+| Backend  | Java 21 · Spring Boot 3 · H2 (in-memory) |
+| Frontend | React 19 · Vite · Ant Design             |
+| Infra    | Docker · Docker Compose                  |
 
 ---
 
-## Avvio rapido 
-
-> **Pre-requisito:** avere [Docker Desktop](https://www.docker.com/products/docker-desktop/) installato e in esecuzione.
+## Quick Start
 
 ```bash
 docker compose up --build
 ```
 
-Al termine del build:
+After the build is complete:
 
-| Servizio | URL |
-|----------|-----|
-| 🖥️ Frontend | <http://localhost:5173> |
-| ⚙️ Backend API | <http://localhost:8080> |
-| 📖 Swagger UI | <http://localhost:8080/swagger-ui.html> |
-| 🗄️ H2 Console | <http://localhost:8080/h2-console> |
+| Service     | URL                                     |
+| ----------- | --------------------------------------- |
+| Frontend    | <http://localhost:5173>                 |
+| Backend API | <http://localhost:8080>                 |
+| Swagger UI  | <http://localhost:8080/swagger-ui.html> |
+| H2 Console  | <http://localhost:8080/h2-console>      |
 
-Per fermare tutto:
+To stop everything:
 
 ```bash
-docker compose down
+docker compose down --remove-orphans
 ```
 
 ---
 
-##  Avvio in modalità sviluppo (senza Docker)
+## Start in development mode (without Docker)
 
 ### Backend
 
@@ -52,15 +50,15 @@ npm install
 npm run dev
 ```
 
-Il frontend sarà disponibile su <http://localhost:5173>.
+The frontend will be available at <http://localhost:5173>.
 
 ---
 
-##  Struttura del progetto
+## Project Structure
 
 ```
 Pizza/
-├── awesome-pizza-backend/   # Spring Boot API
-├── awesome-pizza-frontend/  # React 
-└── docker-compose.yml       # Orchestrazione Docker
+├── awesome-pizza-backend/ # Spring Boot API
+├── awesome-pizza-frontend/ # React
+└── docker-compose.yml # Docker Orchestration
 ```
